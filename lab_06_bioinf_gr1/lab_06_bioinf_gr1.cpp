@@ -73,18 +73,23 @@ int main()
 	cout << "miesiac " << datax.substr(5, 2) << endl;
 	cout << "dzien " << datax.substr(8, 2) << endl;*/
 	//zad.9
-	string text, wyraz;
-	cout << "podaj tekst: ";
-	getline(cin, text);
-cout << "podaj szukany wyraz: ";
-	cin >> wyraz;
-	int location = text.find(wyraz, 0);
-	if (location != -1) {
-		cout << location;
-	}
-	else {
-		cout << "nie ma tego w tekscie.";
-	}
+//	string text, wyraz;
+//	cout << "podaj tekst: ";
+//	getline(cin, text);
+//cout << "podaj szukany wyraz: ";
+//	cin >> wyraz;
+//	int location = text.find(wyraz, 0);
+//	if (location != -1) {
+//		cout << location;
+//	}
+//	else {
+//		cout << "nie ma tego w tekscie.";
+//	}
+	//zad.10
+	//string email;
+	//cout << "podaj swój email: ";
+	//cin >> email;
+	//cout << "nazwa u¿ytkownika: " << email.substr(0, email.find('@', 0)) << endl << "domena: " << email.substr(email.find('@', 0) + 1);
 	return 0;
 }
    
