@@ -98,7 +98,12 @@ int main()
 	cin >> nazwisko;
 	godnosc = imie + " " + nazwisko;
 	cout << godnosc << endl << "dlugosc: " << godnosc.length() << endl;*/
-	
+	//zad.12
+	string liczba;
+	cout << "podaj liczbe: ";
+	cin >> liczba;
+	int cyfra = stoi(liczba);
+	cout << cyfra<<" "<<cyfra * 2 << " " << cyfra + 10;
 	
 	return 0;
 }
