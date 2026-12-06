@@ -90,6 +90,16 @@ int main()
 	//cout << "podaj swój email: ";
 	//cin >> email;
 	//cout << "nazwa u¿ytkownika: " << email.substr(0, email.find('@', 0)) << endl << "domena: " << email.substr(email.find('@', 0) + 1);
+	//zad.11
+	/*string imie, nazwisko, godnosc;
+	cout << "podaj imie: ";
+	cin >> imie;
+	cout << "podaj nazwisko: ";
+	cin >> nazwisko;
+	godnosc = imie + " " + nazwisko;
+	cout << godnosc << endl << "dlugosc: " << godnosc.length() << endl;*/
+	
+	
 	return 0;
 }
    
